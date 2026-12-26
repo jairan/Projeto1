@@ -1,3 +1,3 @@
-# Radar de Licitações — protótipo (modo demonstração)
+# Radar de Licitações
 
-Arquivos estáticos do frontend com dados FICTÍCIOS. Servidos em https://radar.jjar.com.br por um Cloudflare Worker.
+Arquivos compilados do frontend publicados em https://radar.jjar.com.br.
